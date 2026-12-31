@@ -1,0 +1,6 @@
+interface:
+  display_name: "项目目标与验收"
+  short_description: "用项目原生入口验证用户结果，检查整体目标、质量底线和真实运行证据"
+  default_prompt: "使用 $project-goals 核对当前项目的验收线和不可退化项，从原始结果判断能否进入下一步。"
+policy:
+  allow_implicit_invocation: true
