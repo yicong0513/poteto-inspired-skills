@@ -1,0 +1,6 @@
+interface:
+  display_name: "项目设计原则"
+  short_description: "把纠偏落到项目原生检查，让 API 与 Lint 报错直接给出正确写法"
+  default_prompt: "使用 $design-principles 判断这次纠偏能否提前拦截，落实最小约束，实测错误提示和替代写法。"
+policy:
+  allow_implicit_invocation: true
